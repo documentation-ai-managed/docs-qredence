@@ -1,0 +1,90 @@
+---
+title: Introduction to Qredence
+description: Discover Qredence, your default documentation space for organizing and managing project documentation with ease.
+---
+
+## Overview
+
+Qredence provides a centralized platform where you create, organize, and manage all your project documentation. You build structured knowledge bases with version control, search, and collaboration tools tailored for teams. Start documenting your projects immediately without complex setups.
+
+## Key Features
+
+Qredence offers powerful tools to streamline your documentation workflow. Explore these core capabilities:
+
+<Columns cols={3}>
+  <Card title="Organized Spaces" icon="folder" href="#spaces">
+    Create unlimited documentation spaces for different projects. Nest pages hierarchically for intuitive navigation.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes with full Git integration. Roll back to previous versions effortlessly.
+  </Card>
+  <Card title="Real-time Collaboration" icon="users" href="#collaboration">
+    Invite team members to edit simultaneously. Add comments and @mentions for seamless teamwork.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Customize your spaces with the brand color `#3B82F6` for a consistent look across your documentation.
+</Callout>
+
+## Benefits for Your Projects
+
+You gain efficiency by centralizing all project docs in one place. Reduce onboarding time for new team members with searchable, up-to-date content. Version control prevents data loss, while collaboration features keep everyone aligned. Scale from small projects to enterprise knowledge bases without limits.
+
+## Quick Start
+
+Get up and running in minutes:
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://app.qredence.com` with your email.
+  </Step>
+  <Step title="New Space" icon="plus">
+    Click "New Space" and name it for your project, like "MyApp Docs".
+  </Step>
+  <Step title="Add Pages" icon="file-text">
+    Create your first page and start writing Markdown content.
+  </Step>
+  <Step title="Invite Team" icon="mail">
+    Share the space link with collaborators.
+  </Step>
+</Steps>
+
+```javascript
+// Example: Embed Qredence page in your app
+import { QredenceEmbed } from '@qredence/embed';
+
+<QredenceEmbed spaceId="your-space-id" pageId="introduction" />
+```
+
+## Quick Navigation
+
+Jump to essential sections:
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="rocket" href="/quickstart">
+    Set up your first documentation space.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure access with API keys and OAuth.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize your docs environment.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Track the latest updates.
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="Solo Developer" icon="code">
+    Focus on versioned pages for your codebase.
+  </Tab>
+  <Tab title="Team Lead" icon="users">
+    Enable permissions and workflows for contributors.
+  </Tab>
+</Tabs>
+
+<Expandable title="Advanced Customization" default-open="false">
+  Integrate with `https://api.example.com/v1/docs` for automated publishing.
+</Expandable>

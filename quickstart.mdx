@@ -1,0 +1,160 @@
+---
+title: Quickstart Guide
+description: Get started with Qredence by setting up your account and creating your first documentation space in minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: A GitHub account for content import
+
+</Callout>
+
+Qredence works entirely in the browser, so no downloads or installations are required.
+
+## Create Your Account and Log In
+
+Follow these steps to set up your Qredence account.
+
+<Steps>
+  <Step title="Visit Qredence" icon="globe">
+
+    Open your browser and navigate to `https://app.qredence.com`.
+
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+
+    Click **Sign Up** and enter your email, name, and a secure password. Qredence sends a verification email immediately.
+
+  </Step>
+  <Step title="Verify Email" icon="mail">
+
+    Check your inbox and click the verification link. Return to the app and log in.
+
+  </Step>
+  <Step title="Complete Onboarding" icon="check-circle">
+
+    Answer a few quick questions about your project to personalize your dashboard.
+
+  </Step>
+</Steps>
+
+## Create Your First Documentation Project
+
+Now, build your documentation space.
+
+<Steps>
+  <Step title="New Project" icon="plus">
+
+    From the dashboard, click **New Documentation Space** and enter a name like "My Project Docs".
+
+  </Step>
+  <Step title="Set Permissions" icon="shield">
+
+    Choose visibility: **Public**, **Private**, or **Team**. Add collaborators if needed.
+
+  </Step>
+  <Step title="Customize Settings" icon="settings">
+
+    Select your brand color (`#3B82F6` for Qredence blue) and default page template.
+
+  </Step>
+</Steps>
+
+## Navigate the Basic Interface
+
+Qredence's interface is intuitive. Key areas include:
+
+<Columns cols={3}>
+  <Card title="Sidebar" icon="menu" href="#">
+
+    Access projects, pages, and settings.
+
+  </Card>
+  <Card title="Editor" icon="edit-3" href="#">
+
+    Real-time MDX editor with live preview.
+
+  </Card>
+  <Card title="Preview" icon="eye" href="#">
+
+    See changes instantly across devices.
+
+  </Card>
+</Columns>
+
+## Import Initial Content
+
+Add your first pages using these methods.
+
+<Tabs>
+  <Tab title="Markdown Upload" icon="upload">
+
+    Drag and drop `.md` or `.mdx` files directly into your project.
+
+    ````markdown
+    ## Welcome
+
+    This is your first page.
+
+    - Feature 1
+    - Feature 2
+    ````
+
+  </Tab>
+  <Tab title="GitHub Repo" icon="github">
+
+    Connect your repo for automatic sync.
+
+    <CodeGroup tabs="JavaScript,Python">
+    ````javascript
+    // Example GitHub API call (optional automation)
+    fetch('https://api.github.com/repos/user/repo/contents/docs', {
+      headers: { Authorization: `token ${YOUR_TOKEN}` }
+    });
+    ````
+
+    ````python
+    import requests
+    response = requests.get('https://api.github.com/repos/user/repo/contents/docs',
+                           headers={'Authorization': f'token {YOUR_TOKEN}'})
+    ````
+    </CodeGroup>
+
+  </Tab>
+  <Tab title="Manual Editor" icon="edit">
+
+    Start from scratch in the visual editor.
+
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+
+  Pro tip: Use the `{brandColor}` variable in your MDX for consistent theming, like `<div style={{color: '{brandColor}'}}>Text</div>`.
+
+</Callout>
+
+## Next Steps
+
+Explore more features:
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="lock" href="/authentication">
+
+  Secure your spaces with API keys and OAuth.
+
+</Card>
+  <Card title="Advanced Guides" icon="book-open" href="/guides">
+
+  Dive into custom components and workflows.
+
+</Card>
+</Columns>
+
+You're now ready to organize all your project documentation in Qredence!

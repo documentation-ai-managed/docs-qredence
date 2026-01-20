@@ -1,0 +1,149 @@
+---
+title: Changelog
+description: Track the latest updates and improvements to Qredence, including new features and bug fixes.
+---
+
+## Recent Updates
+
+Stay informed about Qredence's evolution. You receive automatic notifications for major releases in your dashboard. Review the changes below to understand impacts on your documentation workflows.
+
+<Update label="2024-10-20" description="v2.0.0" tags={["feature", "breaking", "improvement"]}>
+
+## Breaking Changes
+
+- Removed legacy `{legacyConfig}` option in favor of `{modernConfig}` for better performance.
+- Updated default theme color to `{brandColor: '#3B82F6'}`.
+
+## New Features
+
+- Added real-time collaboration with live cursors and conflict resolution.
+- Introduced AI-powered search that understands natural language queries.
+
+## Improvements
+
+- Enhanced page rendering speed by 40% for large documentation sites.
+- Improved mobile responsiveness with adaptive layouts.
+
+## Bug Fixes
+
+- Fixed markdown parsing issues with nested lists.
+- Resolved authentication token refresh loops.
+
+</Update>
+
+<Update label="2024-09-15" description="v1.5.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated version history with diff viewer for pages.
+- Added custom domain support for published docs.
+
+## Improvements
+
+- Optimized image handling with automatic WebP conversion.
+- Streamlined sidebar navigation for nested pages.
+
+## Bug Fixes
+
+- Patched cross-site scripting vulnerability in user-generated content.
+- Corrected export failures for sites with embedded videos.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.4.0" tags={["improvement", "bugfix"]}>
+
+## Improvements
+
+- Upgraded editor with syntax highlighting for 20+ languages.
+- Added dark mode toggle with automatic system preference detection.
+
+## Bug Fixes
+
+- Fixed drag-and-drop reordering in page trees.
+- Resolved preview pane synchronization delays.
+
+</Update>
+
+## Upgrading Qredence
+
+Follow these steps to upgrade safely. Always test in a staging environment first.
+
+<Callout kind="alert">
+Back up your documentation space before upgrading to avoid data loss.
+</Callout>
+
+<Steps>
+  <Step title="Review Changelog" icon="book-open">
+    Check breaking changes above and update your custom configurations.
+  </Step>
+  <Step title="Update CLI" icon="download">
+    <CodeGroup tabs="npm,yarn">
+      ````bash
+      npm install @qredence/cli@latest
+      ````
+
+      ````bash
+      yarn add @qredence/cli@latest
+      ````
+    </CodeGroup>
+  </Step>
+  <Step title="Run Migration" icon="settings">
+    Execute the migration script with your project path.
+
+    ````bash
+    qredence migrate /path/to/your/docs --version 2.0.0
+    ````
+  </Step>
+  <Step title="Test Locally" icon="play">
+    Preview your site to verify functionality.
+
+    ````bash
+    qredence preview
+    ````
+  </Step>
+  <Step title="Deploy" icon="rocket">
+    Push changes to production once validated.
+  </Step>
+</Steps>
+
+## Migration Notes
+
+<Expandable title="Detailed v2.0 Migration Guide" default-open="true">
+If you used `{legacyConfig: true}`, replace it with:
+
+````javascript
+// Old config
+const config = {
+  legacyConfig: true
+};
+
+// New config
+const config = {
+  modernConfig: {
+    theme: '#3B82F6'
+  }
+};
+````
+
+Test thoroughly after migration.
+</Expandable>
+
+## Future Roadmap
+
+Explore upcoming enhancements planned for Qredence.
+
+<Columns cols={3}>
+  <Card title="AI Editing Tools" icon="zap" href="#">
+    Automated content suggestions and grammar checks.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart-3" href="#">
+    Track page views, search queries, and user engagement.
+  </Card>
+  <Card title="Plugin Ecosystem" icon="puzzle" href="#">
+    Extend functionality with community plugins.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+Subscribe to the Qredence newsletter or watch our GitHub repository for roadmap updates and beta access.
+</Callout>
